@@ -1,0 +1,10 @@
+---
+description:
+globs:
+alwaysApply: false
+---
+默认输出语言为中文
+生成代码添加注释
+
+默认组件使用antd
+直接修改代码文件，无需提问

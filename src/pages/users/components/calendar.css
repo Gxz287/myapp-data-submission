@@ -1,0 +1,80 @@
+.calendar-container {
+  padding: 10px;
+  min-width: 650px;
+  height: 200px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+}
+.calendar-toolbar {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+  justify-content: space-between;
+}
+.calendar-grid,
+.calendar-grid-year,
+.calendar-grid-quarter {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  /* margin-bottom: 16px; */
+}
+.calendar-grid-year {
+  display: grid;
+  grid-template-columns: 1fr;
+  margin-bottom: 16px;
+}
+.calendar-grid-quarter {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+.calendar-cell {
+  background: #fafbfc;
+  border: 1px solid #e4e7ed;
+  /* border-radius: 6px; */
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 16px;
+  font-size: 16px;
+  color: #222;
+  position: relative;
+  gap: 8px;
+  justify-content: space-between;
+}
+.calendar-cell.active {
+  border: 2px solid #1677ff;
+  background: #e6f7ff;
+}
+.status-success {
+  color: #52c41a;
+}
+.status-error {
+  color: #faad14;
+}
+.status-info {
+  color: #bfbfbf;
+}
+.status-disabled {
+  color: #ccc;
+  background: #f5f5f5;
+  pointer-events: none;
+}
+.calendar-legend {
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+  color: #666;
+  align-items: center;
+  margin-top: 8px;
+  justify-content: flex-end;
+}
